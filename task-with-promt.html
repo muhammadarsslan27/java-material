@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JS Practice with Prompt</title>
+</head>
+<body>
+
+<script>
+
+// Q1 Positive or Negative
+document.write("Q1: Positive or Negative<br>");
+let num = Number(prompt("Positive or Negative Enter your number"));
+if (num > 0) document.write("Positive<br><br>");
+else if (num < 0) document.write("Negative<br><br>");
+else document.write("Zero<br><br>");
+
+
+// Q2 Even or Odd
+document.write("Q2: Even or Odd<br>");
+let n = Number(prompt("Even or Odd"));
+if (n % 2 === 0) document.write("Even<br><br>");
+else document.write("Odd<br><br>");
+
+
+// Q3 Sum greater than 50
+document.write("Q3: Sum > 50<br>");
+let a = Number(prompt("Sum > 50  Enter first number:"));
+let b = Number(prompt("Sum > 50  Enter second number:"));
+let sum = a + b;
+if (sum > 50) document.write("Sum is greater than 50<br><br>");
+else document.write("Sum is less than or equal to 50<br><br>");
+
+
+// Q4 Multiplication > 100
+document.write("Q4: Multiplication > 100<br>");
+let c = Number(prompt("Multiplication > 100 Enter first number:"));
+let d = Number(prompt("Multiplication > 100 Enter second number:"));
+let mul = c * d;
+if (mul > 100) document.write("Multiplication is greater than 100<br><br>");
+else document.write("Multiplication is less than or equal to 100<br><br>");
+
+
+// Q5 Pass / Fail
+document.write("Q5: Pass or Fail<br>");
+let marks = Number(prompt("Pass or Fail Enter marks:"));
+if (marks >= 50) document.write("Pass<br><br>");
+else document.write("Fail<br><br>");
+
+
+// Q6 Greater Number
+document.write("Q6: Greater Number<br>");
+let num1 = Number(prompt("Greater Number Enter first number:"));
+let num2 = Number(prompt("Greater Number Enter second number:"));
+if (num1 > num2) document.write("Greater number is: " + num1 + "<br><br>");
+else document.write("Greater number is: " + num2 + "<br><br>");
+
+
+// Q7 Divisible by 5
+document.write("Q7: Divisible by 5<br>");
+let x = Number(prompt("Divisible by 5 Enter a number:"));
+if (x % 5 === 0) document.write("Divisible by 5<br><br>");
+else document.write("Not divisible by 5<br><br>");
+
+
+// Q8 Voting Eligibility
+document.write("Q8: Voting Eligibility<br>");
+let age = Number(prompt("Voting Eligibility Enter your age:"));
+if (age >= 18) document.write("Eligible for Vote<br><br>");
+else document.write("Not Eligible<br><br>");
+
+
+// Q9 Tax Applied
+document.write("Q9: Tax System<br>");
+let salary = Number(prompt("Tax System Enter your salary:"));
+if (salary >= 50000) document.write("Tax Applied<br><br>");
+else document.write("No Tax<br><br>");
+
+
+// Q10 Login System
+document.write("Q10: Login System<br>");
+let username = "arslan";
+let password = "12345";
+
+let inputUser = prompt("Login System< Enter username:");
+let inputPass = password("Login System Enter password:");
+
+if (inputUser === username && inputPass === password)
+    document.write("Login Successful<br><br>");
+else
+    document.write("Invalid Username or Password<br><br>");
+
+</script>
+
+</body>
+</html>
